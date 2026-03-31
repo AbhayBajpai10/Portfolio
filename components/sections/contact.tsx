@@ -166,7 +166,7 @@ const handleSubmit = async (e: React.FormEvent) => {
                     setFormData({ ...formData, email: e.target.value })
                   }
                   className="w-full px-4 py-3 rounded-lg bg-secondary border border-border focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary transition-colors text-foreground"
-                  placeholder="your@email.com"
+                  placeholder="your @email.com"
                   required
                 />
               </div>
@@ -182,7 +182,7 @@ const handleSubmit = async (e: React.FormEvent) => {
                   }
                   rows={4}
                   className="w-full px-4 py-3 rounded-lg bg-secondary border border-border focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary transition-colors text-foreground resize-none"
-                  placeholder="Your message..."
+                  placeholder="Dear Abhay Bajpai, I just went through your portfolio and would like to offer you a job..."
                   required
                 />
               </div>

@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from "react"
 import gsap from "gsap"
-import { Avatar3D } from "@/components/avatar-3d"
+import Image from "next/image"
+
 import { ArrowDown, Download, Mail, ExternalLink } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
@@ -213,9 +214,24 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* 3D Avatar */}
+          {/* Profile Picture */}
           <div className="flex justify-center order-1 lg:order-2">
-            <Avatar3D />
+            <div className="relative w-64 md:w-80 lg:w-96 aspect-4/5">
+              {/* Apple-style Glow effect */}
+              <div className="absolute -inset-2 rounded-4xl bg-linear-to-tr from-primary/40 via-primary/10 to-primary/40 blur-xl opacity-50 animate-pulse" />
+              <div className="absolute inset-0 rounded-4xl bg-primary/20 blur-2xl" />
+              
+              {/* Image Container */}
+              <div className="relative w-full h-full rounded-2xl bg-card overflow-hidden border border-primary/30 shadow-2xl shadow-primary/40">
+                <Image
+                  src="/images/abhay-profile.jpg"
+                  alt="Abhay Bajpai"
+                  fill
+                  className="object-cover"
+                  priority
+                />
+              </div>
+            </div>
           </div>
         </div>
       </div>
